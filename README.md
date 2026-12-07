@@ -36,4 +36,4 @@ Right now I'm learning **Python for AI/ML**, working through fundamentals (CS50)
 
 ### Get in touch
 
-[abdulhaleemayomide@gmail.com](mailto:abdulhaleemayomide@gmail.com) · [itzhaleem.dev](https://itzhaleem.dev) · [@itzHaleem](https://twitter.com/itzHaleem)
+[abdulhaleemayomide@gmail.com](mailto:abdulhaleemayomide@gmail.com) · [itzhaleem.dev](https://itzhaleem.xyz) · [@itzHaleem](https://twitter.com/itzHaleem)
